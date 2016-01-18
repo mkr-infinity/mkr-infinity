@@ -11,7 +11,7 @@
 
 
 ## 🧠 About Me
-```
+```python
 mkrInfinity = {
     "identity": {
         "name": "Mohammad Kaif Raja",
