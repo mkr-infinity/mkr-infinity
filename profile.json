@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": "https://mkr-infinity.github.io/#person",
+  "@id": "https://kaif.is-a.dev/#person",
   "name": "Mohammad Kaif Raja",
   "givenName": "Mohammad",
   "additionalName": "Kaif",
@@ -16,7 +16,7 @@
   ],
   "description": "Open-source software builder, Android modding and GSI/bootloader guide author, Linux system tweaker, and no-code tool crafter from India.",
   "disambiguatingDescription": "Indian open-source software developer and creator of MKR Music and Revision Master, active on GitHub as @mkr-infinity and social platforms as @mkr_infinity.",
-  "url": "https://mkr-infinity.github.io/",
+  "url": "https://kaif.is-a.dev/",
   "mainEntityOfPage": "https://github.com/mkr-infinity",
   "homeLocation": {
     "@type": "Place",
