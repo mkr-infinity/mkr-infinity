@@ -164,5 +164,16 @@
       "propertyID": "Instagram",
       "value": "mkr_infinity"
     }
-  ]
+  ],
+  "brand": {
+    "@type": "Brand",
+    "name": "MKR Infinity",
+    "alternateName": [
+      "MKR",
+      "mkrinfinity",
+      "MKR Music",
+      "MKR Studio"
+    ],
+    "url": "https://kaif.is-a.dev/"
+  }
 }
