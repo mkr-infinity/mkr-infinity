@@ -102,7 +102,7 @@ mkrInfinity = {
 </div>
 
 <details>
- <summary><strong>👇 CLICK HERE TO EXPLORE MY PROJECTS</strong>　│　⭐ Featured Apps　│　🧰 Tools & Guides</summary>
+  <summary><strong>👇 CLICK HERE TO EXPLORE MY PROJECTS</strong> | ⭐ Featured Apps | 🧰 Tools &amp; Guides</summary>
 <br/>
 
 <div align="center">
