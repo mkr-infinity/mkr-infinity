@@ -109,7 +109,7 @@ mkrInfinity = {
 
 
 
-## FEATURED BUILDS
+<h2>FEATURED BUILDS</h2>
 
 <sub>Three projects. Three different ideas. One open-source journey.</sub>
 
