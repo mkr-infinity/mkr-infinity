@@ -164,6 +164,21 @@
       "@type": "PropertyValue",
       "propertyID": "Instagram",
       "value": "mkr_infinity"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Alias",
+      "value": "mkrinfinity"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Brand",
+      "value": "MKR / MKR Infinity"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Website",
+      "value": "https://kaif.is-a.dev/"
     }
   ],
   "brand": {
