@@ -180,7 +180,7 @@ A practical reference for ADB, Fastboot, and Android device-development workflow
 
 <div align="center">
 
-## THE TOOLBOX
+<h2>THE TOOLBOX</h2>
 
 <sub>More things from the workbench — explore, experiment, and build.</sub>
 
