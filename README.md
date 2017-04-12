@@ -168,7 +168,7 @@ A practical reference for ADB, Fastboot, and Android device-development workflow
 <div align="center">
 
 <a href="https://github.com/mkr-infinity/android-command-cheatsheet"><img src="https://img.shields.io/badge/⌘%20EXPLORE%20PROJECT-F97316?style=for-the-badge&logo=github&logoColor=18181B" alt="Explore Android Command Cheatsheet"/></a>
-<a href="https://mkr-infinity.github.io/android-command-cheatsheet/"><img src="https://img.shields.io/badge/↗%20TRY%20LIVE%20TOOL-18181B?style=for-the-badge&logoColor=F97316" alt="Try Android Command Cheatsheet"/></a>
+<a href="https://mkr-infinity.github.io/android-command-cheatsheet/"><img src="https://img.shields.io/badge/↗%20TRY%20LIVE%20TOOL-18181B?style=for-the-badge&logo=android&logoColor=F97316" alt="Try Android Command Cheatsheet"/></a>
 
 </div>
 
