@@ -2,9 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ddccfe,100:0464cd&height=210&section=header&text=Mohammad%20Kaif%20Raja&fontSize=44&fontColor=86ddf3&fontAlignY=36&animation=fadeIn&desc=@mkr-infinity%20/%20@mkr_infinity&descAlignY=52&descAlign=50&descSize=18&descColor=c22e1d"/>
 </p>
 
-
-
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2500&pause=1000&color=FFD800&center=true&vCenter=true&width=550&lines=Tech+Enthusiast;System+Builder;Android/Linux+Tweaker;Open+Source+Contributor;Performance+Tools+Builder;FOSS+Projects+Crafter;No-Code+Tool+Crafter" />
 </p>
