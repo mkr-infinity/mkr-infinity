@@ -10,6 +10,9 @@
 
 
 ## 🧠 About Me
+
+**Mohammad Kaif Raja** (also known as **Kaif**, **MKR**, **`@mkr-infinity`**, and **`@mkr_infinity`**) is an open-source software builder, Android modding and GSI/bootloader specialist, Linux system tweaker, and web/no-code tool crafter based in **India (IST, UTC+5:30)**.
+
 ```python
 mkrInfinity = {
     "identity": {
