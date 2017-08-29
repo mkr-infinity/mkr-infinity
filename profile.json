@@ -64,7 +64,7 @@
     {
       "@type": "CreativeWork",
       "name": "Guide-for-flashing-GSI-to-any-device",
-      "url": "https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/",
+      "url": "https://kaif.is-a.dev/Guide-for-flashing-GSI-to-any-device/",
       "codeRepository": "https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device",
       "programmingLanguage": "TypeScript",
       "description": "Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices."
@@ -73,7 +73,7 @@
       "@type": "SoftwareApplication",
       "name": "Revision-Master",
       "applicationCategory": "EducationalApplication",
-      "url": "https://mkr-infinity.github.io/Revision-Master/",
+      "url": "https://kaif.is-a.dev/Revision-Master/",
       "codeRepository": "https://github.com/mkr-infinity/Revision-Master",
       "programmingLanguage": "TypeScript",
       "description": "Offline-first study app with AI-generated flashcards, mock tests, and a focus timer."
@@ -81,7 +81,7 @@
     {
       "@type": "CreativeWork",
       "name": "Guide-to-unlock-Bootloader",
-      "url": "https://mkr-infinity.github.io/Guide-to-unlock-Bootloader/",
+      "url": "https://kaif.is-a.dev/Guide-to-unlock-Bootloader/",
       "codeRepository": "https://github.com/mkr-infinity/Guide-to-unlock-Bootloader",
       "programmingLanguage": "HTML",
       "description": "Beginner guide to unlocking Android bootloaders via Fastboot workflows."
@@ -89,7 +89,7 @@
     {
       "@type": "WebApplication",
       "name": "readme-hub",
-      "url": "https://mkr-infinity.github.io/readme-hub/",
+      "url": "https://kaif.is-a.dev/readme-hub/",
       "codeRepository": "https://github.com/mkr-infinity/readme-hub",
       "programmingLanguage": "TypeScript",
       "description": "Hub for creating polished GitHub project and profile READMEs."
@@ -141,7 +141,7 @@
     {
       "@type": "WebApplication",
       "name": "android-command-cheatsheet",
-      "url": "https://mkr-infinity.github.io/android-command-cheatsheet/",
+      "url": "https://kaif.is-a.dev/android-command-cheatsheet/",
       "codeRepository": "https://github.com/mkr-infinity/android-command-cheatsheet",
       "programmingLanguage": "TypeScript",
       "description": "Searchable reference for Android ADB and Fastboot commands with examples and quick-copy support."
