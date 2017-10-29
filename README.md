@@ -17,6 +17,7 @@
 mkrInfinity = {
     "identity": {
         "name": "Mohammad Kaif Raja",
+        "also_known_as": ["Kaif", "MKR", "mkr-infinity", "mkr_infinity"],
         "handles": ["@mkr-infinity", "@mkr_infinity"],
         "role": "Open Source Builder, No-Code Crafter & System Optimizer"
     },
