@@ -19,7 +19,8 @@ mkrInfinity = {
         "name": "Mohammad Kaif Raja",
         "also_known_as": ["Kaif", "MKR", "mkr-infinity", "mkr_infinity"],
         "handles": ["@mkr-infinity", "@mkr_infinity"],
-        "role": "Open Source Builder, No-Code Crafter & System Optimizer"
+        "role": "Open Source Builder, No-Code Crafter & System Optimizer",
+        "location": "India (IST, UTC+5:30)"
     },
 
     "expertise": [
