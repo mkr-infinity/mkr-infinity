@@ -20,7 +20,8 @@ mkrInfinity = {
         "also_known_as": ["Kaif", "MKR", "mkr-infinity", "mkr_infinity"],
         "handles": ["@mkr-infinity", "@mkr_infinity"],
         "role": "Open Source Builder, No-Code Crafter & System Optimizer",
-        "location": "India (IST, UTC+5:30)"
+        "location": "India (IST, UTC+5:30)",
+        "websites": ["https://mkr-infinity.github.io/", "https://mkr-music.is-a.software/"]
     },
 
     "expertise": [
