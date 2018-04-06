@@ -31,6 +31,11 @@ mkrInfinity = {
         "No-Code Tool Building"
     ],
 
+    "languages_and_stack": [
+        "TypeScript", "Kotlin", "JavaScript", "React", "Bash",
+        "HTML", "CSS", "Linux", "Docker", "Firebase"
+    ],
+
     "tagline": "Crafted by curiosity, perfected by persistence."
 }
 ```
