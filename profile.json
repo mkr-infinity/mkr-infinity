@@ -148,9 +148,14 @@
     }
   ],
   "subjectOf": [
+    "https://kaif.is-a.dev/llms.txt",
+    "https://kaif.is-a.dev/llms-full.txt",
+    "https://kaif.is-a.dev/sitemap.xml",
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/README.md",
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms.txt",
-    "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms-full.txt"
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms-full.txt",
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/CITATION.cff",
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/.well-known/ai-catalog.json"
   ],
   "identifier": [
     {
