@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2500&pause=1000&color=FFD800&center=true&vCenter=true&width=550&lines=Tech+Enthusiast;System+Builder;Android/Linux+Tweaker;Open+Source+Contributor;Performance+Tools+Builder;FOSS+Projects+Crafter;No-Code+Tool+Crafter" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2500&pause=1000&color=FFD800&center=true&vCenter=true&width=550&lines=Tech+Enthusiast;System+Builder;Android/Linux+Tweaker;Open+Source+Contributor;Performance+Tools+Builder;FOSS+Projects+Crafter;No-Code+Tool+Crafter" alt="Mohammad Kaif Raja roles: Tech Enthusiast, System Builder, Android and Linux Tweaker, Open Source Contributor"/>
 </p>
 
 <h1 align="center">Mohammad Kaif Raja (@mkr-infinity / @mkr_infinity)</h1>
