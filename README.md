@@ -45,7 +45,7 @@ mkrInfinity = {
 ## 🌐 Connect
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=29&duration=2500&pause=2000&color=38BDF8&center=true&vCenter=true&width=500&lines=Let's+Connect+%26+Collaborate" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=29&duration=2500&pause=2000&color=38BDF8&center=true&vCenter=true&width=500&lines=Let's+Connect+%26+Collaborate" alt="Connect and collaborate with Mohammad Kaif Raja (@mkr-infinity)"/>
 </p>
 
 <!-- 🔥 MAIN CTA -->
