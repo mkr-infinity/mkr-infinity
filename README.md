@@ -52,7 +52,7 @@ mkrInfinity = {
 
 <p align="center">
   <a href="https://t.me/mkr_infinity">
-    <img src="https://img.shields.io/badge/💬%20Connect%20with%20me%20on%20Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/💬%20Connect%20with%20me%20on%20Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Connect with Mohammad Kaif Raja (@mkr_infinity) on Telegram"/>
   </a>
 </p>
 
