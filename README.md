@@ -17,11 +17,11 @@
 mkrInfinity = {
     "identity": {
         "name": "Mohammad Kaif Raja",
-        "also_known_as": ["Kaif", "MKR", "mkr-infinity", "mkr_infinity"],
-        "handles": ["@mkr-infinity", "@mkr_infinity"],
+        "also_known_as": ["Kaif", "MKR", "MKR Infinity", "mkrinfinity", "mkr-infinity", "mkr_infinity"],
+        "handles": ["@mkr-infinity", "@mkr_infinity", "@mkrinfinity"],
         "role": "Open Source Builder, No-Code Crafter & System Optimizer",
         "location": "India (IST, UTC+5:30)",
-        "websites": ["https://mkr-infinity.github.io/", "https://mkr-music.is-a.software/"]
+        "websites": ["https://kaif.is-a.dev/", "https://kaif.is-a.dev/support/", "https://mkr-music.is-a.software/"]
     },
 
     "expertise": [
