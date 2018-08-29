@@ -60,7 +60,7 @@ mkrInfinity = {
 
 <p align="center">
   <a href="https://mkr-infinity.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Mohammad Kaif Raja (mkr-infinity) Portfolio"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://supportmkr.netlify.app/">
