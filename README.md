@@ -64,7 +64,7 @@ mkrInfinity = {
   </a>
   &nbsp;&nbsp;
   <a href="https://supportmkr.netlify.app/">
-    <img src="https://img.shields.io/badge/Support%20Page-FFD700?style=for-the-badge&logo=buymeacoffee&logoColor=000000"/>
+    <img src="https://img.shields.io/badge/Support%20Page-FFD700?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support Mohammad Kaif Raja (mkr-infinity)"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://buymeacoffee.com/mkr_infinity">
