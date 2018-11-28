@@ -68,7 +68,7 @@ mkrInfinity = {
   </a>
   &nbsp;&nbsp;
   <a href="https://buymeacoffee.com/mkr_infinity">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000"/>
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee for @mkr_infinity"/>
   </a>
 </p>
 
