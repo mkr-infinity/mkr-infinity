@@ -76,7 +76,7 @@ mkrInfinity = {
 
 <p align="center">
   <a href="https://instagram.com/mkr_infinity">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow @mkr_infinity on Instagram"/>
   </a>
 </p>
 
