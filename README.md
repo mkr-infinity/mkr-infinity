@@ -88,7 +88,7 @@ mkrInfinity = {
 ## ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,kali,bash,docker,md,js,react,firebase,html,css,git,github" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,kali,bash,docker,md,js,react,firebase,html,css,git,github" alt="Tech stack of Mohammad Kaif Raja: Linux, Arch, Debian, Ubuntu, Kali, Bash, Docker, Markdown, JavaScript, React, Firebase, HTML, CSS, Git, GitHub" />
 </p>
 
 <p align="center">
