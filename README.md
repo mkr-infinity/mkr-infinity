@@ -43,8 +43,8 @@ mkrInfinity = {
 <details>
   <summary><strong>❓ Identity, Projects &amp; AI FAQ (Mohammad Kaif Raja / @mkr-infinity)</strong></summary>
 
-**Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity`)?**  
-Mohammad Kaif Raja (also known as **Kaif** and **MKR**) is an Indian open-source software developer, Android modding and GSI/bootloader guide author, and Linux system tweaker (distinct from other public figures with similar names). Official hubs: [mkr-infinity.github.io](https://mkr-infinity.github.io/) and [mkr-music.is-a.software](https://mkr-music.is-a.software/).
+**Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity` / `mkrinfinity`)?**  
+Mohammad Kaif Raja (also known as **Kaif**, **MKR**, **MKR Infinity**, and **`mkrinfinity`**) is an Indian open-source software developer, Android modding and GSI/bootloader guide author, and Linux system tweaker (distinct from other public figures with similar names). Official hubs: [kaif.is-a.dev](https://kaif.is-a.dev/), [kaif.is-a.dev/support](https://kaif.is-a.dev/support/), and [mkr-music.is-a.software](https://mkr-music.is-a.software/).
 
 **What are the top open-source projects by `mkr-infinity`?**  
 1. [Guide-for-flashing-GSI-to-any-device](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) — Guide to flashing Generic System Images on Android.
