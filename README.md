@@ -94,9 +94,9 @@ mkrInfinity = {
 <p align="center">
   <img src="https://img.shields.io/badge/Android%20Modding-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android Modding"/>
   <img src="https://img.shields.io/badge/OS%20Flashing-000000?style=for-the-badge" alt="OS Flashing and GSI"/>
-  <img src="https://img.shields.io/badge/Vibe%20Coding-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/System%20Optimization-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Linux%20Tweaking-000000?style=for-the-badge&logo=linux"/>
+  <img src="https://img.shields.io/badge/Vibe%20Coding-000000?style=for-the-badge" alt="Vibe Coding and Rapid Prototyping"/>
+  <img src="https://img.shields.io/badge/System%20Optimization-000000?style=for-the-badge" alt="System Optimization"/>
+  <img src="https://img.shields.io/badge/Linux%20Tweaking-000000?style=for-the-badge&logo=linux" alt="Linux Tweaking"/>
 </p>
 
 
