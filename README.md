@@ -268,9 +268,9 @@ Every repository is another experiment, lesson, or idea in progress.
 
 |      Name      |                                    Icon                                    |                   Wallet Address                   |
 | :------------: | :------------------------------------------------------------------------: | :------------------------------------------------: |
-|    TON (TON)   |  <img src="https://cryptologos.cc/logos/toncoin-ton-logo.png" width="28"/> | `UQDTX8QV6csepk9U1-dGzhoPfE4MUZTzAjjVE6YVIKVWuVj1` |
-| Ethereum (ETH) | <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" width="28"/> |    `0x56dC57B9D03C6b947e49a28edC7e18FBe383365a`    |
-|  Solana (SOL)  |  <img src="https://cryptologos.cc/logos/solana-sol-logo.png" width="28"/>  |   `9JEjaDCfe9esp6ECpyww7Gm3NUcieiy7hMU1pKMQVWxP`   |
+|    TON (TON)   |  <img src="https://cryptologos.cc/logos/toncoin-ton-logo.png" width="28" alt="Toncoin TON logo"/> | `UQDTX8QV6csepk9U1-dGzhoPfE4MUZTzAjjVE6YVIKVWuVj1` |
+| Ethereum (ETH) | <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" width="28" alt="Ethereum ETH logo"/> |    `0x56dC57B9D03C6b947e49a28edC7e18FBe383365a`    |
+|  Solana (SOL)  |  <img src="https://cryptologos.cc/logos/solana-sol-logo.png" width="28" alt="Solana SOL logo"/>  |   `9JEjaDCfe9esp6ECpyww7Gm3NUcieiy7hMU1pKMQVWxP`   |
 
 
 <p align="center">
