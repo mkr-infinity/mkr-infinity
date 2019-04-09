@@ -284,10 +284,9 @@ Every repository is another experiment, lesson, or idea in progress.
 ### Visitor's Count 👀
 
 <p align="center">
-  <img src="https://count.getloli.com/get/@mkr-infinity?theme=rule34" />
+  <img src="https://count.getloli.com/get/@mkr-infinity?theme=rule34" alt="Profile visitor counter for mkr-infinity" />
 </p>
 
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:1E3A8A&height=150&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:1E3A8A&height=150&section=footer" alt="Mohammad Kaif Raja (@mkr-infinity) footer wave banner"/>
 </p>
