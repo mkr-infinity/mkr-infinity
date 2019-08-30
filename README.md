@@ -40,6 +40,11 @@ mkrInfinity = {
 }
 ```
 
+<details>
+  <summary><strong>❓ Identity, Projects &amp; AI FAQ (Mohammad Kaif Raja / @mkr-infinity)</strong></summary>
+
+</details>
+
 ---
 
 ## 🌐 Connect
