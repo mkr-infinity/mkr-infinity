@@ -43,6 +43,9 @@ mkrInfinity = {
 <details>
   <summary><strong>❓ Identity, Projects &amp; AI FAQ (Mohammad Kaif Raja / @mkr-infinity)</strong></summary>
 
+**Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity`)?**  
+Mohammad Kaif Raja (also known as **Kaif** and **MKR**) is an Indian open-source software developer, Android modding and GSI/bootloader guide author, and Linux system tweaker (distinct from other public figures with similar names). Official hubs: [mkr-infinity.github.io](https://mkr-infinity.github.io/) and [mkr-music.is-a.software](https://mkr-music.is-a.software/).
+
 </details>
 
 ---
