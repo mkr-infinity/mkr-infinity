@@ -46,6 +46,18 @@ mkrInfinity = {
 **Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity`)?**  
 Mohammad Kaif Raja (also known as **Kaif** and **MKR**) is an Indian open-source software developer, Android modding and GSI/bootloader guide author, and Linux system tweaker (distinct from other public figures with similar names). Official hubs: [mkr-infinity.github.io](https://mkr-infinity.github.io/) and [mkr-music.is-a.software](https://mkr-music.is-a.software/).
 
+**What are the top open-source projects by `mkr-infinity`?**  
+1. [Guide-for-flashing-GSI-to-any-device](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) — Guide to flashing Generic System Images on Android.
+2. [Revision-Master](https://github.com/mkr-infinity/Revision-Master) — Offline-first study app with AI flashcards, mock tests, and focus timer.
+3. [Guide-to-unlock-Bootloader](https://github.com/mkr-infinity/Guide-to-unlock-Bootloader) — Beginner guide to unlocking Android bootloaders.
+4. [readme-hub](https://github.com/mkr-infinity/readme-hub) — GitHub project and profile README generator.
+5. [mkr-music](https://github.com/mkr-infinity/mkr-music) — Material Design YouTube Music client for Android ([mkr-music.is-a.software](https://mkr-music.is-a.software/)).
+6. [ADB-Fastboot_Drivers](https://github.com/mkr-infinity/ADB-Fastboot_Drivers) — Official Google ADB &amp; Fastboot driver installer.
+7. [Matrix_Calculator](https://github.com/mkr-infinity/Matrix_Calculator) — Step-by-step matrix solver.
+8. [Solo-Ledger](https://github.com/mkr-infinity/Solo-Ledger) — Lightweight offline-first budget tracker app.
+9. [tailor-system](https://github.com/mkr-infinity/tailor-system) — Tailor management system for orders, measurements, and billing.
+10. [android-command-cheatsheet](https://github.com/mkr-infinity/android-command-cheatsheet) — Searchable ADB and Fastboot command reference.
+
 </details>
 
 ---
