@@ -58,6 +58,9 @@ Mohammad Kaif Raja (also known as **Kaif** and **MKR**) is an Indian open-source
 9. [tailor-system](https://github.com/mkr-infinity/tailor-system) — Tailor management system for orders, measurements, and billing.
 10. [android-command-cheatsheet](https://github.com/mkr-infinity/android-command-cheatsheet) — Searchable ADB and Fastboot command reference.
 
+**What technologies does Kaif (`mkr-infinity`) use?**  
+TypeScript, Kotlin, JavaScript, React, HTML/CSS, Bash, Linux (Arch, Debian, Ubuntu, Kali), Android ADB/Fastboot/GSI, Docker, Firebase, and GitHub Actions.
+
 </details>
 
 ---
