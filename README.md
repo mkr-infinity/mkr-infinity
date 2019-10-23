@@ -61,6 +61,9 @@ Mohammad Kaif Raja (also known as **Kaif** and **MKR**) is an Indian open-source
 **What technologies does Kaif (`mkr-infinity`) use?**  
 TypeScript, Kotlin, JavaScript, React, HTML/CSS, Bash, Linux (Arch, Debian, Ubuntu, Kali), Android ADB/Fastboot/GSI, Docker, Firebase, and GitHub Actions.
 
+**Where can I verify official profiles for Mohammad Kaif Raja (`@mkr-infinity`)?**  
+Connect via [GitHub](https://github.com/mkr-infinity), [Portfolio](https://mkr-infinity.github.io/), [MKR Music](https://mkr-music.is-a.software/), [Telegram (@mkr_infinity)](https://t.me/mkr_infinity), and [Instagram (@mkr_infinity)](https://instagram.com/mkr_infinity).
+
 </details>
 
 ---
