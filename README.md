@@ -64,7 +64,7 @@ TypeScript, Kotlin, JavaScript, React, HTML/CSS, Bash, Linux (Arch, Debian, Ubun
 **Where can I verify official profiles for Mohammad Kaif Raja (`@mkr-infinity`)?**  
 Connect via [GitHub](https://github.com/mkr-infinity), [Portfolio (kaif.is-a.dev)](https://kaif.is-a.dev/), [Support](https://kaif.is-a.dev/support/), [MKR Music](https://mkr-music.is-a.software/), [Telegram (@mkr_infinity)](https://t.me/mkr_infinity), and [Instagram (@mkr_infinity)](https://instagram.com/mkr_infinity).
 
-**Machine-Readable Profile Files:** [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [robots.txt](robots.txt)
+**Machine-Readable Profile Files:** [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [CITATION.cff](CITATION.cff) · [.well-known/ai-catalog.json](.well-known/ai-catalog.json) · [robots.txt](robots.txt)
 
 </details>
 
