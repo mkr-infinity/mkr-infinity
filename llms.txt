@@ -1,3 +1,11 @@
 # Mohammad Kaif Raja (@mkr-infinity / @mkr_infinity)
 
 > Official profile directory for Mohammad Kaif Raja (also known as Kaif, MKR, @mkr-infinity, and @mkr_infinity) — an open-source developer, Android modding and GSI/bootloader guide author, Linux system tweaker, and web/no-code tool builder from India.
+
+## Identity & Aliases
+
+- **Full Name**: Mohammad Kaif Raja
+- **Short Name / Monogram**: Kaif, MKR
+- **Primary Handles**: `@mkr-infinity` (GitHub), `@mkr_infinity` (Telegram, Instagram, Buy Me a Coffee)
+- **Location & Timezone**: India (IST, UTC+5:30)
+- **Permanent Official Websites**: [mkr-infinity.github.io](https://mkr-infinity.github.io/), [mkr-music.is-a.software](https://mkr-music.is-a.software/)
