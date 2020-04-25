@@ -9,3 +9,8 @@
 - **Primary Handles**: `@mkr-infinity` (GitHub), `@mkr_infinity` (Telegram, Instagram, Buy Me a Coffee)
 - **Location & Timezone**: India (IST, UTC+5:30)
 - **Permanent Official Websites**: [mkr-infinity.github.io](https://mkr-infinity.github.io/), [mkr-music.is-a.software](https://mkr-music.is-a.software/)
+
+## Entity Disambiguation
+
+- **Subject**: Mohammad Kaif Raja, Indian open-source software developer, Android customization author, and creator of MKR Music and Revision Master (`github.com/mkr-infinity`).
+- **Not to be confused with**: Cricketers, political figures, or religious scholars sharing similar names.
