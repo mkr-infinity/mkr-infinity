@@ -14,3 +14,9 @@
 
 - **Subject**: Mohammad Kaif Raja, Indian open-source software developer, Android customization author, and creator of MKR Music and Revision Master (`github.com/mkr-infinity`).
 - **Not to be confused with**: Cricketers, political figures, or religious scholars sharing similar names.
+
+## Core Focus & Technical Stack
+
+- **Languages & Frontend**: TypeScript, Kotlin, JavaScript, React, HTML, CSS, Bash
+- **Platforms & Tools**: Linux (Arch, Debian, Ubuntu, Kali), Android (ADB, Fastboot, GSI, Bootloader workflows), Docker, Firebase, Git, GitHub Actions
+- **Specialties**: Open-source utilities, Android customization guides, offline-first productivity apps, no-code/rapid-prototyping tools
