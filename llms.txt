@@ -5,10 +5,11 @@
 ## Identity & Aliases
 
 - **Full Name**: Mohammad Kaif Raja
-- **Short Name / Monogram**: Kaif, MKR
-- **Primary Handles**: `@mkr-infinity` (GitHub), `@mkr_infinity` (Telegram, Instagram, Buy Me a Coffee)
+- **Short Name / Monogram**: Kaif, MKR, MKR Infinity
+- **Primary Handles & Aliases**: `mkrinfinity`, `@mkrinfinity`, `@mkr-infinity` (GitHub), `@mkr_infinity` (Telegram, Instagram, Buy Me a Coffee)
+- **MKR Ecosystem Terms**: MKR Infinity, MKR Music (`mkrmusic`), MKR Studio
 - **Location & Timezone**: India (IST, UTC+5:30)
-- **Permanent Official Websites**: [mkr-infinity.github.io](https://mkr-infinity.github.io/), [mkr-music.is-a.software](https://mkr-music.is-a.software/)
+- **Permanent Official Websites**: [kaif.is-a.dev](https://kaif.is-a.dev/), [kaif.is-a.dev/support](https://kaif.is-a.dev/support/), [mkr-music.is-a.software](https://mkr-music.is-a.software/)
 
 ## Entity Disambiguation
 
