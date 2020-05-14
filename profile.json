@@ -62,7 +62,10 @@
   ],
   "owns": [
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "SoftwareSourceCode"
+      ],
       "name": "Guide-for-flashing-GSI-to-any-device",
       "url": "https://kaif.is-a.dev/Guide-for-flashing-GSI-to-any-device/",
       "codeRepository": "https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device",
@@ -70,7 +73,10 @@
       "description": "Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices."
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "Revision-Master",
       "applicationCategory": "EducationalApplication",
       "url": "https://kaif.is-a.dev/Revision-Master/",
@@ -79,7 +85,10 @@
       "description": "Offline-first study app with AI-generated flashcards, mock tests, and a focus timer."
     },
     {
-      "@type": "CreativeWork",
+      "@type": [
+        "CreativeWork",
+        "SoftwareSourceCode"
+      ],
       "name": "Guide-to-unlock-Bootloader",
       "url": "https://kaif.is-a.dev/Guide-to-unlock-Bootloader/",
       "codeRepository": "https://github.com/mkr-infinity/Guide-to-unlock-Bootloader",
@@ -87,7 +96,10 @@
       "description": "Beginner guide to unlocking Android bootloaders via Fastboot workflows."
     },
     {
-      "@type": "WebApplication",
+      "@type": [
+        "WebApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "readme-hub",
       "url": "https://kaif.is-a.dev/readme-hub/",
       "codeRepository": "https://github.com/mkr-infinity/readme-hub",
@@ -95,7 +107,10 @@
       "description": "Hub for creating polished GitHub project and profile READMEs."
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "mkr-music",
       "operatingSystem": "Android",
       "applicationCategory": "MultimediaApplication",
@@ -105,7 +120,10 @@
       "description": "Refined Material Design YouTube Music client for Android."
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "ADB-Fastboot_Drivers",
       "operatingSystem": "Windows",
       "url": "https://github.com/mkr-infinity/ADB-Fastboot_Drivers",
@@ -113,7 +131,10 @@
       "description": "Setup resource for installing official Google ADB and Fastboot USB drivers."
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "Matrix_Calculator",
       "applicationCategory": "UtilitiesApplication",
       "url": "https://github.com/mkr-infinity/Matrix_Calculator",
@@ -122,7 +143,10 @@
       "description": "Matrix calculator and solver with step-by-step solutions."
     },
     {
-      "@type": "SoftwareApplication",
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "Solo-Ledger",
       "operatingSystem": "Android",
       "applicationCategory": "FinanceApplication",
@@ -132,14 +156,20 @@
       "description": "Lightweight, offline-first personal budget tracker app."
     },
     {
-      "@type": "WebApplication",
+      "@type": [
+        "WebApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "tailor-system",
       "url": "https://tailorsystem.netlify.app/",
       "codeRepository": "https://github.com/mkr-infinity/tailor-system",
       "description": "Tailor management system with customer tracking, measurements, order workflows, and billing."
     },
     {
-      "@type": "WebApplication",
+      "@type": [
+        "WebApplication",
+        "SoftwareSourceCode"
+      ],
       "name": "android-command-cheatsheet",
       "url": "https://kaif.is-a.dev/android-command-cheatsheet/",
       "codeRepository": "https://github.com/mkr-infinity/android-command-cheatsheet",
@@ -155,7 +185,8 @@
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms.txt",
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms-full.txt",
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/CITATION.cff",
-    "https://github.com/mkr-infinity/mkr-infinity/blob/main/.well-known/ai-catalog.json"
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/.well-known/ai-catalog.json",
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/robots.txt"
   ],
   "identifier": [
     {
