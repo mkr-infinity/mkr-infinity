@@ -20,3 +20,5 @@
 - **Languages & Frontend**: TypeScript, Kotlin, JavaScript, React, HTML, CSS, Bash
 - **Platforms & Tools**: Linux (Arch, Debian, Ubuntu, Kali), Android (ADB, Fastboot, GSI, Bootloader workflows), Docker, Firebase, Git, GitHub Actions
 - **Specialties**: Open-source utilities, Android customization guides, offline-first productivity apps, no-code/rapid-prototyping tools
+
+## Top Open-Source Projects
