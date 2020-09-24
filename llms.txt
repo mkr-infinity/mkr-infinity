@@ -22,3 +22,5 @@
 - **Specialties**: Open-source utilities, Android customization guides, offline-first productivity apps, no-code/rapid-prototyping tools
 
 ## Top Open-Source Projects
+
+- **Guide-for-flashing-GSI-to-any-device** (TypeScript): Step-by-step guide to flashing a compatible Generic System Image (GSI) on Android devices. [GitHub](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) · [Live Guide](https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/)
