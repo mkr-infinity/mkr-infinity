@@ -24,21 +24,21 @@
 
 ## Top Open-Source Projects
 
-- **Guide-for-flashing-GSI-to-any-device** (TypeScript): Step-by-step guide to flashing a compatible Generic System Image (GSI) on Android devices. [GitHub](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) · [Live Guide](https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/)
-- **Revision-Master** (TypeScript): Offline-first study companion with AI-generated flashcards, mock tests, and a focus timer. [GitHub](https://github.com/mkr-infinity/Revision-Master) · [Live App](https://mkr-infinity.github.io/Revision-Master/)
-- **Guide-to-unlock-Bootloader** (HTML): Beginner-friendly guide covering Android bootloader unlocking and Fastboot workflows. [GitHub](https://github.com/mkr-infinity/Guide-to-unlock-Bootloader) · [Live Guide](https://mkr-infinity.github.io/Guide-to-unlock-Bootloader/)
-- **readme-hub** (TypeScript): Tool for creating structured GitHub project and profile READMEs. [GitHub](https://github.com/mkr-infinity/readme-hub) · [Live App](https://mkr-infinity.github.io/readme-hub/)
+- **Guide-for-flashing-GSI-to-any-device** (TypeScript): Step-by-step guide to flashing a compatible Generic System Image (GSI) on Android devices. [GitHub](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) · [Live Guide](https://kaif.is-a.dev/Guide-for-flashing-GSI-to-any-device/)
+- **Revision-Master** (TypeScript): Offline-first study companion with AI-generated flashcards, mock tests, and a focus timer. [GitHub](https://github.com/mkr-infinity/Revision-Master) · [Live App](https://kaif.is-a.dev/Revision-Master/)
+- **Guide-to-unlock-Bootloader** (HTML): Beginner-friendly guide covering Android bootloader unlocking and Fastboot workflows. [GitHub](https://github.com/mkr-infinity/Guide-to-unlock-Bootloader) · [Live Guide](https://kaif.is-a.dev/Guide-to-unlock-Bootloader/)
+- **readme-hub** (TypeScript): Tool for creating structured GitHub project and profile READMEs. [GitHub](https://github.com/mkr-infinity/readme-hub) · [Live App](https://kaif.is-a.dev/readme-hub/)
 - **mkr-music** (Kotlin): Open-source Material Design YouTube Music client for Android designed for ad-free discovery and playback. [GitHub](https://github.com/mkr-infinity/mkr-music) · [Website](https://mkr-music.is-a.software/)
 - **ADB-Fastboot_Drivers**: Setup resource for installing official Google ADB and Fastboot USB drivers on Windows. [GitHub](https://github.com/mkr-infinity/ADB-Fastboot_Drivers)
 - **Matrix_Calculator** (TypeScript): Matrix calculator and solver with step-by-step mathematical solutions. [GitHub](https://github.com/mkr-infinity/Matrix_Calculator)
 - **Solo-Ledger** (Kotlin): Lightweight, offline-first personal budget and expense tracker app. [GitHub](https://github.com/mkr-infinity/Solo-Ledger)
 - **tailor-system**: Tailor management system with customer tracking, measurements, order workflows, and billing. [GitHub](https://github.com/mkr-infinity/tailor-system) · [Live Demo](https://tailorsystem.netlify.app/)
-- **android-command-cheatsheet** (TypeScript): Searchable reference for Android ADB and Fastboot commands with examples and quick-copy support. [GitHub](https://github.com/mkr-infinity/android-command-cheatsheet) · [Live Tool](https://mkr-infinity.github.io/android-command-cheatsheet/)
+- **android-command-cheatsheet** (TypeScript): Searchable reference for Android ADB and Fastboot commands with examples and quick-copy support. [GitHub](https://github.com/mkr-infinity/android-command-cheatsheet) · [Live Tool](https://kaif.is-a.dev/android-command-cheatsheet/)
 
 ## Official Links & Social Profiles
 
 - [GitHub Profile (@mkr-infinity)](https://github.com/mkr-infinity)
-- [Portfolio Website](https://mkr-infinity.github.io/)
+- [Portfolio Website](https://kaif.is-a.dev/)
 - [MKR Music Official Site](https://mkr-music.is-a.software/)
 - [Telegram (@mkr_infinity)](https://t.me/mkr_infinity)
 - [Instagram (@mkr_infinity)](https://instagram.com/mkr_infinity)
@@ -63,6 +63,6 @@ Official channels for Mohammad Kaif Raja are GitHub (`github.com/mkr-infinity`),
 
 - Canonical GitHub Profile: https://github.com/mkr-infinity
 - Canonical Profile README: https://github.com/mkr-infinity/mkr-infinity
-- Permanent Portfolio URL: https://mkr-infinity.github.io/
+- Permanent Portfolio URL: https://kaif.is-a.dev/
 - Permanent MKR Music URL: https://mkr-music.is-a.software/
 - Full AI Context: [llms-full.txt](llms-full.txt) · [profile.json](profile.json)
