@@ -24,3 +24,4 @@
 ## Top Open-Source Projects
 
 - **Guide-for-flashing-GSI-to-any-device** (TypeScript): Step-by-step guide to flashing a compatible Generic System Image (GSI) on Android devices. [GitHub](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) · [Live Guide](https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/)
+- **Revision-Master** (TypeScript): Offline-first study companion with AI-generated flashcards, mock tests, and a focus timer. [GitHub](https://github.com/mkr-infinity/Revision-Master) · [Live App](https://mkr-infinity.github.io/Revision-Master/)
