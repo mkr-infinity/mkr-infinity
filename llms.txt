@@ -38,7 +38,8 @@
 ## Official Links & Social Profiles
 
 - [GitHub Profile (@mkr-infinity)](https://github.com/mkr-infinity)
-- [Portfolio Website](https://kaif.is-a.dev/)
+- [Portfolio Website (kaif.is-a.dev)](https://kaif.is-a.dev/)
+- [Official Support Portal](https://kaif.is-a.dev/support/)
 - [MKR Music Official Site](https://mkr-music.is-a.software/)
 - [Telegram (@mkr_infinity)](https://t.me/mkr_infinity)
 - [Instagram (@mkr_infinity)](https://instagram.com/mkr_infinity)
