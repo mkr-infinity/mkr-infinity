@@ -10,9 +10,6 @@
 
 
 ## 🧠 About Me
-
-**Mohammad Kaif Raja** (also known as **Kaif**, **MKR**, **MKR Infinity**, **`mkrinfinity`**, **`@mkr-infinity`**, and **`@mkr_infinity`**) is an open-source software builder, Android modding and GSI/bootloader specialist, Linux system tweaker, and web/no-code tool crafter based in **India (IST, UTC+5:30)** — known on GitHub and open-source software hubs for building Android applications and Linux/web developer utilities, including [MKR Music](https://github.com/mkr-infinity/mkr-music), [Revision Master](https://github.com/mkr-infinity/Revision-Master), [GSI Flashing Guide](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device), [ReadmeHub](https://github.com/mkr-infinity/readme-hub), and [Android Command Cheatsheet](https://github.com/mkr-infinity/android-command-cheatsheet). Official sites: [kaif.is-a.dev](https://kaif.is-a.dev/) · [kaif.is-a.dev/support](https://kaif.is-a.dev/support/) · [mkr-music.is-a.software](https://mkr-music.is-a.software/) · AI/Search metadata: [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [CITATION.cff](CITATION.cff).
-
 ```python
 mkrInfinity = {
     "identity": {
