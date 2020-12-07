@@ -27,3 +27,4 @@
 - **Revision-Master** (TypeScript): Offline-first study companion with AI-generated flashcards, mock tests, and a focus timer. [GitHub](https://github.com/mkr-infinity/Revision-Master) · [Live App](https://mkr-infinity.github.io/Revision-Master/)
 - **Guide-to-unlock-Bootloader** (HTML): Beginner-friendly guide covering Android bootloader unlocking and Fastboot workflows. [GitHub](https://github.com/mkr-infinity/Guide-to-unlock-Bootloader) · [Live Guide](https://mkr-infinity.github.io/Guide-to-unlock-Bootloader/)
 - **readme-hub** (TypeScript): Tool for creating structured GitHub project and profile READMEs. [GitHub](https://github.com/mkr-infinity/readme-hub) · [Live App](https://mkr-infinity.github.io/readme-hub/)
+- **mkr-music** (Kotlin): Open-source Material Design YouTube Music client for Android designed for ad-free discovery and playback. [GitHub](https://github.com/mkr-infinity/mkr-music) · [Website](https://mkr-music.is-a.software/)
