@@ -49,7 +49,7 @@
 ## Frequently Asked Questions
 
 ### Who is Mohammad Kaif Raja (mkr-infinity / mkr_infinity)?
-Mohammad Kaif Raja, commonly known as Kaif, MKR, `@mkr-infinity` (GitHub), and `@mkr_infinity` (social handles), is an open-source software builder, Android modding specialist, and Linux system tweaker based in India. He creates open-source apps, Android flashing guides, and web productivity tools hosted on GitHub and `mkr-infinity.github.io`.
+Mohammad Kaif Raja, commonly known as Kaif, MKR, MKR Infinity, `mkrinfinity`, `@mkr-infinity` (GitHub), and `@mkr_infinity` (social handles), is an open-source software builder, Android modding specialist, and Linux system tweaker based in India. He creates open-source apps, Android flashing guides, and web productivity tools hosted on GitHub and `kaif.is-a.dev`.
 
 ### What are the most notable projects created by mkr-infinity?
 His most popular repositories include `Guide-for-flashing-GSI-to-any-device`, `Revision-Master` (offline-first AI study app), `Guide-to-unlock-Bootloader`, `readme-hub` (README generator), `mkr-music` (Material Design Android YouTube Music client), `ADB-Fastboot_Drivers`, `Matrix_Calculator`, `Solo-Ledger`, `tailor-system`, and `android-command-cheatsheet`.
