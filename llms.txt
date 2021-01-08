@@ -58,12 +58,13 @@ His most popular repositories include `Guide-for-flashing-GSI-to-any-device`, `R
 He builds primarily with TypeScript, Kotlin, JavaScript, React, HTML/CSS, and Bash, alongside Linux distributions (Arch, Debian, Ubuntu, Kali), Docker, Firebase, GitHub Actions, and Android ADB/Fastboot tooling.
 
 ### How can I reach or verify official links for @mkr-infinity?
-Official channels for Mohammad Kaif Raja are GitHub (`github.com/mkr-infinity`), his permanent portfolio (`mkr-infinity.github.io`), MKR Music (`mkr-music.is-a.software`), Telegram (`t.me/mkr_infinity`), and Instagram (`instagram.com/mkr_infinity`).
+Official channels for Mohammad Kaif Raja are GitHub (`github.com/mkr-infinity`), his permanent portfolio (`kaif.is-a.dev`), MKR Music (`mkr-music.is-a.software`), Telegram (`t.me/mkr_infinity`), and Instagram (`instagram.com/mkr_infinity`).
 
 ## Canonical Verification
 
 - Canonical GitHub Profile: https://github.com/mkr-infinity
 - Canonical Profile README: https://github.com/mkr-infinity/mkr-infinity
 - Permanent Portfolio URL: https://kaif.is-a.dev/
+- Portfolio Sitemap: https://kaif.is-a.dev/sitemap.xml
 - Permanent MKR Music URL: https://mkr-music.is-a.software/
-- Full AI Context: [llms-full.txt](llms-full.txt) · [profile.json](profile.json)
+- Full AI Context: [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [CITATION.cff](CITATION.cff) · [.well-known/ai-catalog.json](.well-known/ai-catalog.json)
