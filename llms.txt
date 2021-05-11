@@ -31,3 +31,4 @@
 - **ADB-Fastboot_Drivers**: Setup resource for installing official Google ADB and Fastboot USB drivers on Windows. [GitHub](https://github.com/mkr-infinity/ADB-Fastboot_Drivers)
 - **Matrix_Calculator** (TypeScript): Matrix calculator and solver with step-by-step mathematical solutions. [GitHub](https://github.com/mkr-infinity/Matrix_Calculator)
 - **Solo-Ledger** (Kotlin): Lightweight, offline-first personal budget and expense tracker app. [GitHub](https://github.com/mkr-infinity/Solo-Ledger)
+- **tailor-system**: Tailor management system with customer tracking, measurements, order workflows, and billing. [GitHub](https://github.com/mkr-infinity/tailor-system) · [Live Demo](https://tailorsystem.netlify.app/)
