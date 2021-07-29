@@ -33,3 +33,13 @@
 - **Solo-Ledger** (Kotlin): Lightweight, offline-first personal budget and expense tracker app. [GitHub](https://github.com/mkr-infinity/Solo-Ledger)
 - **tailor-system**: Tailor management system with customer tracking, measurements, order workflows, and billing. [GitHub](https://github.com/mkr-infinity/tailor-system) · [Live Demo](https://tailorsystem.netlify.app/)
 - **android-command-cheatsheet** (TypeScript): Searchable reference for Android ADB and Fastboot commands with examples and quick-copy support. [GitHub](https://github.com/mkr-infinity/android-command-cheatsheet) · [Live Tool](https://mkr-infinity.github.io/android-command-cheatsheet/)
+
+## Official Links & Social Profiles
+
+- [GitHub Profile (@mkr-infinity)](https://github.com/mkr-infinity)
+- [Portfolio Website](https://mkr-infinity.github.io/)
+- [MKR Music Official Site](https://mkr-music.is-a.software/)
+- [Telegram (@mkr_infinity)](https://t.me/mkr_infinity)
+- [Instagram (@mkr_infinity)](https://instagram.com/mkr_infinity)
+- [Support Page](https://supportmkr.netlify.app/)
+- [Buy Me a Coffee](https://buymeacoffee.com/mkr_infinity)
