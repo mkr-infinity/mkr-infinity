@@ -14,7 +14,9 @@
 
 ## 2. Permanent Canonical Domains & Handles
 
-- **Permanent Portfolio URL**: https://mkr-infinity.github.io/
+- **Permanent Portfolio URL**: https://kaif.is-a.dev/
+- **Portfolio Sitemap**: https://kaif.is-a.dev/sitemap.xml
+- **Support Portal**: https://kaif.is-a.dev/support/
 - **Permanent MKR Music URL**: https://mkr-music.is-a.software/
 - **GitHub Profile**: https://github.com/mkr-infinity
 - **Profile Repository**: https://github.com/mkr-infinity/mkr-infinity
