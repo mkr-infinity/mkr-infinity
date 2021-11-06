@@ -45,28 +45,28 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 
 ### 5.1 Guide-for-flashing-GSI-to-any-device
 - **Repository**: https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device
-- **Live Guide**: https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/
+- **Live Guide**: https://kaif.is-a.dev/Guide-for-flashing-GSI-to-any-device/
 - **Primary Language**: TypeScript
 - **Topics**: `gsi`, `customrom`, `flashing`, `flashing-firmware`, `guide`, `rom`
 - **Summary**: Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices.
 
 ### 5.2 Revision-Master
 - **Repository**: https://github.com/mkr-infinity/Revision-Master
-- **Live App**: https://mkr-infinity.github.io/Revision-Master/
+- **Live App**: https://kaif.is-a.dev/Revision-Master/
 - **Primary Language**: TypeScript
 - **Topics**: `ai`, `aistudy`, `revision`, `studyapp`, `studymaster`
 - **Summary**: Smart, offline-first study app with AI-generated flashcards, mock tests, and a built-in focus timer.
 
 ### 5.3 Guide-to-unlock-Bootloader
 - **Repository**: https://github.com/mkr-infinity/Guide-to-unlock-Bootloader
-- **Live Guide**: https://mkr-infinity.github.io/Guide-to-unlock-Bootloader/
+- **Live Guide**: https://kaif.is-a.dev/Guide-to-unlock-Bootloader/
 - **Primary Language**: HTML
 - **Topics**: `bootloader`, `bootloader-unlock`, `fastboot`, `customrom`, `driver`, `guide`
 - **Summary**: Beginner-friendly guide covering Android bootloader unlocking, driver setup, and softbrick/bootloop awareness.
 
 ### 5.4 readme-hub
 - **Repository**: https://github.com/mkr-infinity/readme-hub
-- **Live App**: https://mkr-infinity.github.io/readme-hub/
+- **Live App**: https://kaif.is-a.dev/readme-hub/
 - **Primary Language**: TypeScript
 - **Topics**: `github-readme`, `github-readme-generator`, `profilegenerator`, `readme-badges`, `readme-md`
 - **Summary**: Hub for creating polished GitHub project and profile READMEs with templates and badges.
@@ -102,7 +102,7 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 
 ### 5.10 android-command-cheatsheet
 - **Repository**: https://github.com/mkr-infinity/android-command-cheatsheet
-- **Live Tool**: https://mkr-infinity.github.io/android-command-cheatsheet/
+- **Live Tool**: https://kaif.is-a.dev/android-command-cheatsheet/
 - **Primary Language**: TypeScript
 - **Topics**: `android`, `cheatsheet`, `command-cheatsheet`, `command-line`
 - **Summary**: Searchable reference for Android ADB and Fastboot commands with explanations, examples, categories, and quick-copy support.
@@ -110,7 +110,7 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 ## 6. Verified Official Links & Social Channels
 
 - **GitHub**: https://github.com/mkr-infinity
-- **Portfolio**: https://mkr-infinity.github.io/
+- **Portfolio**: https://kaif.is-a.dev/
 - **MKR Music Site**: https://mkr-music.is-a.software/
 - **Telegram**: https://t.me/mkr_infinity
 - **Instagram**: https://instagram.com/mkr_infinity
