@@ -76,7 +76,7 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Permanent Website**: https://mkr-music.is-a.software/
 - **Primary Language**: Kotlin
 - **Topics**: `android`, `material3`, `material3-expressive`, `mkr-music`, `music-client`, `ytmusic`
-- **Summary**: Open-source, ad-free Material Design 3 YouTube Music client for Android crafted for discovery and clean audio playback.
+- **Summary**: Open-source, ad-free Material Design 3 YouTube Music client (`mkrmusic`) for Android crafted for discovery, synchronized lyrics, MKR Studio Equalizer, and clean audio playback.
 
 ### 5.6 ADB-Fastboot_Drivers
 - **Repository**: https://github.com/mkr-infinity/ADB-Fastboot_Drivers
