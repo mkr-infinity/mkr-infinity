@@ -26,3 +26,6 @@ Allow: /
 # llms.txt: /llms.txt
 # llms-full.txt: /llms-full.txt
 # Schema.org Person JSON-LD: /profile.json
+# AI Catalog: /.well-known/ai-catalog.json
+# Citation Metadata: /CITATION.cff
+Sitemap: https://kaif.is-a.dev/sitemap.xml
