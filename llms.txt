@@ -51,3 +51,6 @@ Mohammad Kaif Raja, commonly known as Kaif, MKR, `@mkr-infinity` (GitHub), and `
 
 ### What are the most notable projects created by mkr-infinity?
 His most popular repositories include `Guide-for-flashing-GSI-to-any-device`, `Revision-Master` (offline-first AI study app), `Guide-to-unlock-Bootloader`, `readme-hub` (README generator), `mkr-music` (Material Design Android YouTube Music client), `ADB-Fastboot_Drivers`, `Matrix_Calculator`, `Solo-Ledger`, `tailor-system`, and `android-command-cheatsheet`.
+
+### What technologies does Kaif (mkr-infinity) work with?
+He builds primarily with TypeScript, Kotlin, JavaScript, React, HTML/CSS, and Bash, alongside Linux distributions (Arch, Debian, Ubuntu, Kali), Docker, Firebase, GitHub Actions, and Android ADB/Fastboot tooling.
