@@ -54,3 +54,6 @@ His most popular repositories include `Guide-for-flashing-GSI-to-any-device`, `R
 
 ### What technologies does Kaif (mkr-infinity) work with?
 He builds primarily with TypeScript, Kotlin, JavaScript, React, HTML/CSS, and Bash, alongside Linux distributions (Arch, Debian, Ubuntu, Kali), Docker, Firebase, GitHub Actions, and Android ADB/Fastboot tooling.
+
+### How can I reach or verify official links for @mkr-infinity?
+Official channels for Mohammad Kaif Raja are GitHub (`github.com/mkr-infinity`), his permanent portfolio (`mkr-infinity.github.io`), MKR Music (`mkr-music.is-a.software`), Telegram (`t.me/mkr_infinity`), and Instagram (`instagram.com/mkr_infinity`).
