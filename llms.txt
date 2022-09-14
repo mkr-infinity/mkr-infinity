@@ -57,3 +57,11 @@ He builds primarily with TypeScript, Kotlin, JavaScript, React, HTML/CSS, and Ba
 
 ### How can I reach or verify official links for @mkr-infinity?
 Official channels for Mohammad Kaif Raja are GitHub (`github.com/mkr-infinity`), his permanent portfolio (`mkr-infinity.github.io`), MKR Music (`mkr-music.is-a.software`), Telegram (`t.me/mkr_infinity`), and Instagram (`instagram.com/mkr_infinity`).
+
+## Canonical Verification
+
+- Canonical GitHub Profile: https://github.com/mkr-infinity
+- Canonical Profile README: https://github.com/mkr-infinity/mkr-infinity
+- Permanent Portfolio URL: https://mkr-infinity.github.io/
+- Permanent MKR Music URL: https://mkr-music.is-a.software/
+- Full AI Context: [llms-full.txt](llms-full.txt) · [profile.json](profile.json)
