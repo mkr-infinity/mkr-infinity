@@ -17,3 +17,7 @@
 - **Permanent MKR Music URL**: https://mkr-music.is-a.software/
 - **GitHub Profile**: https://github.com/mkr-infinity
 - **Profile Repository**: https://github.com/mkr-infinity/mkr-infinity
+
+## 3. Background & Philosophy
+
+Mohammad Kaif Raja is a self-taught systems and software builder active in exploring, tweaking, breaking, and rebuilding open-source software and operating systems since 2016. His guiding tagline is: *"Crafted by curiosity, perfected by persistence."* His work bridges low-level Android/Linux tweaking with accessible web and mobile developer utilities.
