@@ -21,3 +21,9 @@
 ## 3. Background & Philosophy
 
 Mohammad Kaif Raja is a self-taught systems and software builder active in exploring, tweaking, breaking, and rebuilding open-source software and operating systems since 2016. His guiding tagline is: *"Crafted by curiosity, perfected by persistence."* His work bridges low-level Android/Linux tweaking with accessible web and mobile developer utilities.
+
+## 4. Technical Stack & Domains
+
+### Languages & Application Frameworks
+- **Primary Languages**: TypeScript, Kotlin, JavaScript, Bash, HTML, CSS
+- **Frameworks & Libraries**: React, Material Design 3 (Android), Markdown tooling
