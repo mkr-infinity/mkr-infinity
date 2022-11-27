@@ -27,3 +27,7 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 ### Languages & Application Frameworks
 - **Primary Languages**: TypeScript, Kotlin, JavaScript, Bash, HTML, CSS
 - **Frameworks & Libraries**: React, Material Design 3 (Android), Markdown tooling
+
+### Linux & Operating System Environments
+- **Distributions**: Arch Linux, Debian, Ubuntu, Kali Linux
+- **Focus**: OS flashing, custom ISO testing, kernel/system optimization, shell automation
