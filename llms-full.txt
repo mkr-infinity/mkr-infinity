@@ -31,3 +31,6 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 ### Linux & Operating System Environments
 - **Distributions**: Arch Linux, Debian, Ubuntu, Kali Linux
 - **Focus**: OS flashing, custom ISO testing, kernel/system optimization, shell automation
+
+### Android Internals & Device Tooling
+- **Workflows**: ADB, Fastboot, Generic System Images (GSI), bootloader unlocking, USB driver provisioning, custom ROM diagnostics
