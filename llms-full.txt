@@ -34,3 +34,6 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 
 ### Android Internals & Device Tooling
 - **Workflows**: ADB, Fastboot, Generic System Images (GSI), bootloader unlocking, USB driver provisioning, custom ROM diagnostics
+
+### Infrastructure, DevOps & Hosting
+- **Tools**: Git, GitHub, GitHub Actions, Docker, Firebase, GitHub Pages, Netlify
