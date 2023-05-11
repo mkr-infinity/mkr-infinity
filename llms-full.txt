@@ -37,3 +37,5 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 
 ### Infrastructure, DevOps & Hosting
 - **Tools**: Git, GitHub, GitHub Actions, Docker, Firebase, GitHub Pages, Netlify
+
+## 5. Shipped Open-Source Projects (Top 10)
