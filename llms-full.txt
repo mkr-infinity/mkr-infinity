@@ -39,3 +39,10 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Tools**: Git, GitHub, GitHub Actions, Docker, Firebase, GitHub Pages, Netlify
 
 ## 5. Shipped Open-Source Projects (Top 10)
+
+### 5.1 Guide-for-flashing-GSI-to-any-device
+- **Repository**: https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device
+- **Live Guide**: https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/
+- **Primary Language**: TypeScript
+- **Topics**: `gsi`, `customrom`, `flashing`, `flashing-firmware`, `guide`, `rom`
+- **Summary**: Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices.
