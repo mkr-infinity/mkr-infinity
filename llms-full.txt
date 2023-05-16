@@ -46,3 +46,10 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: TypeScript
 - **Topics**: `gsi`, `customrom`, `flashing`, `flashing-firmware`, `guide`, `rom`
 - **Summary**: Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices.
+
+### 5.2 Revision-Master
+- **Repository**: https://github.com/mkr-infinity/Revision-Master
+- **Live App**: https://mkr-infinity.github.io/Revision-Master/
+- **Primary Language**: TypeScript
+- **Topics**: `ai`, `aistudy`, `revision`, `studyapp`, `studymaster`
+- **Summary**: Smart, offline-first study app with AI-generated flashcards, mock tests, and a built-in focus timer.
