@@ -53,3 +53,10 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: TypeScript
 - **Topics**: `ai`, `aistudy`, `revision`, `studyapp`, `studymaster`
 - **Summary**: Smart, offline-first study app with AI-generated flashcards, mock tests, and a built-in focus timer.
+
+### 5.3 Guide-to-unlock-Bootloader
+- **Repository**: https://github.com/mkr-infinity/Guide-to-unlock-Bootloader
+- **Live Guide**: https://mkr-infinity.github.io/Guide-to-unlock-Bootloader/
+- **Primary Language**: HTML
+- **Topics**: `bootloader`, `bootloader-unlock`, `fastboot`, `customrom`, `driver`, `guide`
+- **Summary**: Beginner-friendly guide covering Android bootloader unlocking, driver setup, and softbrick/bootloop awareness.
