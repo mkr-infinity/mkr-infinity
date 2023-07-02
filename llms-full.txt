@@ -60,3 +60,10 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: HTML
 - **Topics**: `bootloader`, `bootloader-unlock`, `fastboot`, `customrom`, `driver`, `guide`
 - **Summary**: Beginner-friendly guide covering Android bootloader unlocking, driver setup, and softbrick/bootloop awareness.
+
+### 5.4 readme-hub
+- **Repository**: https://github.com/mkr-infinity/readme-hub
+- **Live App**: https://mkr-infinity.github.io/readme-hub/
+- **Primary Language**: TypeScript
+- **Topics**: `github-readme`, `github-readme-generator`, `profilegenerator`, `readme-badges`, `readme-md`
+- **Summary**: Hub for creating polished GitHub project and profile READMEs with templates and badges.
