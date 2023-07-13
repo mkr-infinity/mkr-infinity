@@ -67,3 +67,10 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: TypeScript
 - **Topics**: `github-readme`, `github-readme-generator`, `profilegenerator`, `readme-badges`, `readme-md`
 - **Summary**: Hub for creating polished GitHub project and profile READMEs with templates and badges.
+
+### 5.5 mkr-music (MKR Music)
+- **Repository**: https://github.com/mkr-infinity/mkr-music
+- **Permanent Website**: https://mkr-music.is-a.software/
+- **Primary Language**: Kotlin
+- **Topics**: `android`, `material3`, `material3-expressive`, `mkr-music`, `music-client`, `ytmusic`
+- **Summary**: Open-source, ad-free Material Design 3 YouTube Music client for Android crafted for discovery and clean audio playback.
