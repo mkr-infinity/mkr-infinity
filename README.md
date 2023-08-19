@@ -14,11 +14,9 @@
 mkrInfinity = {
     "identity": {
         "name": "Mohammad Kaif Raja",
-        "also_known_as": ["Kaif", "MKR", "MKR Infinity", "mkrinfinity", "mkr-infinity", "mkr_infinity"],
-        "handles": ["@mkr-infinity", "@mkr_infinity", "@mkrinfinity"],
-        "role": "Open Source Builder, No-Code Crafter & System Optimizer",
-        "location": "India (IST, UTC+5:30)",
-        "websites": ["https://kaif.is-a.dev/", "https://kaif.is-a.dev/support/", "https://mkr-music.is-a.software/"]
+        "alias": "mkr-infinity / mkr_infinity",
+        "handle": "@mkr-infinity/@mkr_infinity",
+        "role": "Open Source Builder, No-Code Crafter & System Optimizer"
     },
 
     "expertise": [
@@ -26,11 +24,6 @@ mkrInfinity = {
         "Android/Linux/Windows Tweaking/Breaking",
         "FOSS/Open-Source Tools/Projects Building/Breaking",
         "No-Code Tool Building"
-    ],
-
-    "languages_and_stack": [
-        "TypeScript", "Kotlin", "JavaScript", "React", "Bash",
-        "HTML", "CSS", "Linux", "Docker", "Firebase"
     ],
 
     "tagline": "Crafted by curiosity, perfected by persistence."
