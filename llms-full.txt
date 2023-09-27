@@ -79,3 +79,9 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Repository**: https://github.com/mkr-infinity/ADB-Fastboot_Drivers
 - **Topics**: `adb`, `fastboot`, `fastboot-driver`, `windows-drivers`
 - **Summary**: Utility guide and setup resource for installing official Google ADB and Fastboot USB drivers on Windows.
+
+### 5.7 Matrix_Calculator (Matrix Solver)
+- **Repository**: https://github.com/mkr-infinity/Matrix_Calculator
+- **Primary Language**: TypeScript
+- **Topics**: `calculator`, `matrix`, `matrix-calculator`, `matrix-factorization`, `matrix-solver`
+- **Summary**: Matrix calculator and step-by-step linear algebra solver designed for mathematics students.
