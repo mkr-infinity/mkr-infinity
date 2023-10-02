@@ -85,3 +85,9 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: TypeScript
 - **Topics**: `calculator`, `matrix`, `matrix-calculator`, `matrix-factorization`, `matrix-solver`
 - **Summary**: Matrix calculator and step-by-step linear algebra solver designed for mathematics students.
+
+### 5.8 Solo-Ledger
+- **Repository**: https://github.com/mkr-infinity/Solo-Ledger
+- **Primary Language**: Kotlin
+- **Topics**: `budget`, `budget-tracker`, `expenses-tracker`, `kotlin`, `lightweight`
+- **Summary**: Lightweight, easy-to-use, offline-first personal budget and expense tracker application.
