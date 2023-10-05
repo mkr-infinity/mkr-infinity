@@ -91,3 +91,8 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: Kotlin
 - **Topics**: `budget`, `budget-tracker`, `expenses-tracker`, `kotlin`, `lightweight`
 - **Summary**: Lightweight, easy-to-use, offline-first personal budget and expense tracker application.
+
+### 5.9 tailor-system (Tailor Management System)
+- **Repository**: https://github.com/mkr-infinity/tailor-system
+- **Live Demo**: https://tailorsystem.netlify.app/
+- **Summary**: Tailor management system featuring a public customer website and dashboard for client management, measurements, orders, and billing.
