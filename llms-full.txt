@@ -96,3 +96,10 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Repository**: https://github.com/mkr-infinity/tailor-system
 - **Live Demo**: https://tailorsystem.netlify.app/
 - **Summary**: Tailor management system featuring a public customer website and dashboard for client management, measurements, orders, and billing.
+
+### 5.10 android-command-cheatsheet
+- **Repository**: https://github.com/mkr-infinity/android-command-cheatsheet
+- **Live Tool**: https://mkr-infinity.github.io/android-command-cheatsheet/
+- **Primary Language**: TypeScript
+- **Topics**: `android`, `cheatsheet`, `command-cheatsheet`, `command-line`
+- **Summary**: Searchable reference for Android ADB and Fastboot commands with explanations, examples, categories, and quick-copy support.
