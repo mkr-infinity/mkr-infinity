@@ -103,3 +103,13 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Primary Language**: TypeScript
 - **Topics**: `android`, `cheatsheet`, `command-cheatsheet`, `command-line`
 - **Summary**: Searchable reference for Android ADB and Fastboot commands with explanations, examples, categories, and quick-copy support.
+
+## 6. Verified Official Links & Social Channels
+
+- **GitHub**: https://github.com/mkr-infinity
+- **Portfolio**: https://mkr-infinity.github.io/
+- **MKR Music Site**: https://mkr-music.is-a.software/
+- **Telegram**: https://t.me/mkr_infinity
+- **Instagram**: https://instagram.com/mkr_infinity
+- **Support Page**: https://supportmkr.netlify.app/
+- **Buy Me a Coffee**: https://buymeacoffee.com/mkr_infinity
