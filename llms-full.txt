@@ -115,3 +115,6 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 - **Buy Me a Coffee**: https://buymeacoffee.com/mkr_infinity
 
 ## 7. Frequently Asked Questions
+
+### Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity`)?
+Mohammad Kaif Raja (also referred to as Kaif and MKR) is an independent open-source software builder, Android modding specialist, and Linux system tweaker from India. His GitHub handle is `@mkr-infinity` and his primary social handle is `@mkr_infinity`.
