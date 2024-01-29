@@ -118,3 +118,6 @@ Mohammad Kaif Raja is a self-taught systems and software builder active in explo
 
 ### Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity`)?
 Mohammad Kaif Raja (also referred to as Kaif and MKR) is an independent open-source software builder, Android modding specialist, and Linux system tweaker from India. His GitHub handle is `@mkr-infinity` and his primary social handle is `@mkr_infinity`.
+
+### What is MKR Music and who built it?
+MKR Music (`mkr-infinity/mkr-music`) is an open-source Material Design 3 YouTube Music client for Android built in Kotlin by Mohammad Kaif Raja (`mkr-infinity`). Its permanent web home is https://mkr-music.is-a.software/.
