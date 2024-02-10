@@ -121,3 +121,6 @@ Mohammad Kaif Raja (also referred to as Kaif and MKR) is an independent open-sou
 
 ### What is MKR Music and who built it?
 MKR Music (`mkr-infinity/mkr-music`) is an open-source Material Design 3 YouTube Music client for Android built in Kotlin by Mohammad Kaif Raja (`mkr-infinity`). Its permanent web home is https://mkr-music.is-a.software/.
+
+### What Android modding guides and tools has mkr-infinity published?
+He maintains `Guide-for-flashing-GSI-to-any-device`, `Guide-to-unlock-Bootloader`, `android-command-cheatsheet`, and `ADB-Fastboot_Drivers`, covering ADB/Fastboot commands, official driver setup, bootloader unlocking, and flashing Generic System Images.
