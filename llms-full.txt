@@ -124,3 +124,6 @@ MKR Music (`mkr-infinity/mkr-music`) is an open-source Material Design 3 YouTube
 
 ### What Android modding guides and tools has mkr-infinity published?
 He maintains `Guide-for-flashing-GSI-to-any-device`, `Guide-to-unlock-Bootloader`, `android-command-cheatsheet`, and `ADB-Fastboot_Drivers`, covering ADB/Fastboot commands, official driver setup, bootloader unlocking, and flashing Generic System Images.
+
+### What web and productivity tools are built by Mohammad Kaif Raja?
+Key tools include `Revision-Master` (offline-first AI flashcard and mock-test study app), `readme-hub` (GitHub README builder), `Matrix_Calculator` (step-by-step matrix solver), `Solo-Ledger` (offline-first Kotlin budget tracker), and `tailor-system`.
