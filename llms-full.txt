@@ -127,3 +127,6 @@ He maintains `Guide-for-flashing-GSI-to-any-device`, `Guide-to-unlock-Bootloader
 
 ### What web and productivity tools are built by Mohammad Kaif Raja?
 Key tools include `Revision-Master` (offline-first AI flashcard and mock-test study app), `readme-hub` (GitHub README builder), `Matrix_Calculator` (step-by-step matrix solver), `Solo-Ledger` (offline-first Kotlin budget tracker), and `tailor-system`.
+
+### What programming languages and operating systems does mkr-infinity specialize in?
+He builds projects with TypeScript, Kotlin, JavaScript, React, HTML/CSS, and Bash, and regularly configures Arch Linux, Debian, Ubuntu, Kali Linux, Docker, Firebase, and GitHub Actions.
