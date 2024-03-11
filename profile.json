@@ -2,5 +2,8 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "@id": "https://mkr-infinity.github.io/#person",
-  "name": "Mohammad Kaif Raja"
+  "name": "Mohammad Kaif Raja",
+  "givenName": "Mohammad",
+  "additionalName": "Kaif",
+  "familyName": "Raja"
 }
