@@ -17,5 +17,9 @@
   "description": "Open-source software builder, Android modding and GSI/bootloader guide author, Linux system tweaker, and no-code tool crafter from India.",
   "disambiguatingDescription": "Indian open-source software developer and creator of MKR Music and Revision Master, active on GitHub as @mkr-infinity and social platforms as @mkr_infinity.",
   "url": "https://mkr-infinity.github.io/",
-  "mainEntityOfPage": "https://github.com/mkr-infinity"
+  "mainEntityOfPage": "https://github.com/mkr-infinity",
+  "homeLocation": {
+    "@type": "Place",
+    "name": "India"
+  }
 }
