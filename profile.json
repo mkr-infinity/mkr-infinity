@@ -22,5 +22,11 @@
     "@type": "Place",
     "name": "India"
   },
-  "jobTitle": "Open Source Builder, Android & Linux Systems Tweaker"
+  "jobTitle": "Open Source Builder, Android & Linux Systems Tweaker",
+  "knowsAbout": [
+    "Android Modding",
+    "Generic System Images (GSI)",
+    "Bootloader Unlocking",
+    "ADB and Fastboot"
+  ]
 }
