@@ -40,5 +40,10 @@
     "Firebase",
     "GitHub Actions",
     "Open Source Software"
+  ],
+  "sameAs": [
+    "https://github.com/mkr-infinity",
+    "https://mkr-infinity.github.io/",
+    "https://mkr-music.is-a.software/"
   ]
 }
