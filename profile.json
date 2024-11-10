@@ -49,5 +49,15 @@
     "https://instagram.com/mkr_infinity",
     "https://supportmkr.netlify.app/",
     "https://buymeacoffee.com/mkr_infinity"
+  ],
+  "owns": [
+    {
+      "@type": "CreativeWork",
+      "name": "Guide-for-flashing-GSI-to-any-device",
+      "url": "https://mkr-infinity.github.io/Guide-for-flashing-GSI-to-any-device/",
+      "codeRepository": "https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device",
+      "programmingLanguage": "TypeScript",
+      "description": "Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices."
+    }
   ]
 }
