@@ -58,6 +58,15 @@
       "codeRepository": "https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device",
       "programmingLanguage": "TypeScript",
       "description": "Fully explained guide to flashing a compatible Generic System Image (GSI) to Android devices."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Revision-Master",
+      "applicationCategory": "EducationalApplication",
+      "url": "https://mkr-infinity.github.io/Revision-Master/",
+      "codeRepository": "https://github.com/mkr-infinity/Revision-Master",
+      "programmingLanguage": "TypeScript",
+      "description": "Offline-first study app with AI-generated flashcards, mock tests, and a focus timer."
     }
   ]
 }
