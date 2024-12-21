@@ -25,3 +25,10 @@ keywords:
   - "MKR Studio"
   - "Revision Master"
   - "kaif.is-a.dev"
+identifiers:
+  - type: url
+    value: "https://kaif.is-a.dev/"
+    description: "Official developer portfolio"
+  - type: url
+    value: "https://mkr-music.is-a.software/"
+    description: "Official MKR Music website"
