@@ -1,5 +1,18 @@
 {
   "version": "1.0.0",
   "name": "Mohammad Kaif Raja (@mkr-infinity / mkrinfinity) AI Discovery Catalog",
-  "description": "Machine-readable index of profile, citation, schema, and LLM knowledge resources for Mohammad Kaif Raja (MKR Infinity)."
+  "description": "Machine-readable index of profile, citation, schema, and LLM knowledge resources for Mohammad Kaif Raja (MKR Infinity).",
+  "publisher": {
+    "name": "Mohammad Kaif Raja",
+    "aliases": [
+      "Kaif",
+      "MKR",
+      "MKR Infinity",
+      "mkrinfinity",
+      "@mkrinfinity",
+      "mkr-infinity",
+      "mkr_infinity"
+    ],
+    "github": "https://github.com/mkr-infinity"
+  }
 }
