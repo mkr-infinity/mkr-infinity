@@ -67,6 +67,14 @@
       "codeRepository": "https://github.com/mkr-infinity/Revision-Master",
       "programmingLanguage": "TypeScript",
       "description": "Offline-first study app with AI-generated flashcards, mock tests, and a focus timer."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Guide-to-unlock-Bootloader",
+      "url": "https://mkr-infinity.github.io/Guide-to-unlock-Bootloader/",
+      "codeRepository": "https://github.com/mkr-infinity/Guide-to-unlock-Bootloader",
+      "programmingLanguage": "HTML",
+      "description": "Beginner guide to unlocking Android bootloaders via Fastboot workflows."
     }
   ]
 }
