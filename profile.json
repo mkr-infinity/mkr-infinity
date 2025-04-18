@@ -75,6 +75,14 @@
       "codeRepository": "https://github.com/mkr-infinity/Guide-to-unlock-Bootloader",
       "programmingLanguage": "HTML",
       "description": "Beginner guide to unlocking Android bootloaders via Fastboot workflows."
+    },
+    {
+      "@type": "WebApplication",
+      "name": "readme-hub",
+      "url": "https://mkr-infinity.github.io/readme-hub/",
+      "codeRepository": "https://github.com/mkr-infinity/readme-hub",
+      "programmingLanguage": "TypeScript",
+      "description": "Hub for creating polished GitHub project and profile READMEs."
     }
   ]
 }
