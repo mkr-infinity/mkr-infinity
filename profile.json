@@ -83,6 +83,16 @@
       "codeRepository": "https://github.com/mkr-infinity/readme-hub",
       "programmingLanguage": "TypeScript",
       "description": "Hub for creating polished GitHub project and profile READMEs."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "mkr-music",
+      "operatingSystem": "Android",
+      "applicationCategory": "MultimediaApplication",
+      "url": "https://mkr-music.is-a.software/",
+      "codeRepository": "https://github.com/mkr-infinity/mkr-music",
+      "programmingLanguage": "Kotlin",
+      "description": "Refined Material Design YouTube Music client for Android."
     }
   ]
 }
