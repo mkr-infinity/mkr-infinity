@@ -93,6 +93,14 @@
       "codeRepository": "https://github.com/mkr-infinity/mkr-music",
       "programmingLanguage": "Kotlin",
       "description": "Refined Material Design YouTube Music client for Android."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "ADB-Fastboot_Drivers",
+      "operatingSystem": "Windows",
+      "url": "https://github.com/mkr-infinity/ADB-Fastboot_Drivers",
+      "codeRepository": "https://github.com/mkr-infinity/ADB-Fastboot_Drivers",
+      "description": "Setup resource for installing official Google ADB and Fastboot USB drivers."
     }
   ]
 }
