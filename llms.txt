@@ -67,4 +67,4 @@ Official channels for Mohammad Kaif Raja are GitHub (`github.com/mkr-infinity`),
 - Permanent Portfolio URL: https://kaif.is-a.dev/
 - Portfolio Sitemap: https://kaif.is-a.dev/sitemap.xml
 - Permanent MKR Music URL: https://mkr-music.is-a.software/
-- Full AI Context: [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [CITATION.cff](CITATION.cff) · [.well-known/ai-catalog.json](.well-known/ai-catalog.json)
+- Full AI Context: [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [CITATION.cff](CITATION.cff) · [.well-known/ai-catalog.json](.well-known/ai-catalog.json) · [README.md](README.md) · [robots.txt](robots.txt)
