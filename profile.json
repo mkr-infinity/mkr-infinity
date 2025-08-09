@@ -101,6 +101,15 @@
       "url": "https://github.com/mkr-infinity/ADB-Fastboot_Drivers",
       "codeRepository": "https://github.com/mkr-infinity/ADB-Fastboot_Drivers",
       "description": "Setup resource for installing official Google ADB and Fastboot USB drivers."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Matrix_Calculator",
+      "applicationCategory": "UtilitiesApplication",
+      "url": "https://github.com/mkr-infinity/Matrix_Calculator",
+      "codeRepository": "https://github.com/mkr-infinity/Matrix_Calculator",
+      "programmingLanguage": "TypeScript",
+      "description": "Matrix calculator and solver with step-by-step solutions."
     }
   ]
 }
