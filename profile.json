@@ -110,6 +110,16 @@
       "codeRepository": "https://github.com/mkr-infinity/Matrix_Calculator",
       "programmingLanguage": "TypeScript",
       "description": "Matrix calculator and solver with step-by-step solutions."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Solo-Ledger",
+      "operatingSystem": "Android",
+      "applicationCategory": "FinanceApplication",
+      "url": "https://github.com/mkr-infinity/Solo-Ledger",
+      "codeRepository": "https://github.com/mkr-infinity/Solo-Ledger",
+      "programmingLanguage": "Kotlin",
+      "description": "Lightweight, offline-first personal budget tracker app."
     }
   ]
 }
