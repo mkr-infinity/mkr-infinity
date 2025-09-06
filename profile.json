@@ -120,6 +120,13 @@
       "codeRepository": "https://github.com/mkr-infinity/Solo-Ledger",
       "programmingLanguage": "Kotlin",
       "description": "Lightweight, offline-first personal budget tracker app."
+    },
+    {
+      "@type": "WebApplication",
+      "name": "tailor-system",
+      "url": "https://tailorsystem.netlify.app/",
+      "codeRepository": "https://github.com/mkr-infinity/tailor-system",
+      "description": "Tailor management system with customer tracking, measurements, order workflows, and billing."
     }
   ]
 }
