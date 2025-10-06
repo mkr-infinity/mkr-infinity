@@ -17,5 +17,17 @@
   },
   "canonicalUrl": "https://kaif.is-a.dev/",
   "supportUrl": "https://kaif.is-a.dev/support/",
-  "flagshipProductUrl": "https://mkr-music.is-a.software/"
+  "flagshipProductUrl": "https://mkr-music.is-a.software/",
+  "resources": [
+    {
+      "type": "llms-txt",
+      "path": "/llms.txt",
+      "url": "https://kaif.is-a.dev/llms.txt"
+    },
+    {
+      "type": "llms-full-txt",
+      "path": "/llms-full.txt",
+      "url": "https://kaif.is-a.dev/llms-full.txt"
+    }
+  ]
 }
