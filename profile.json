@@ -127,6 +127,14 @@
       "url": "https://tailorsystem.netlify.app/",
       "codeRepository": "https://github.com/mkr-infinity/tailor-system",
       "description": "Tailor management system with customer tracking, measurements, order workflows, and billing."
+    },
+    {
+      "@type": "WebApplication",
+      "name": "android-command-cheatsheet",
+      "url": "https://mkr-infinity.github.io/android-command-cheatsheet/",
+      "codeRepository": "https://github.com/mkr-infinity/android-command-cheatsheet",
+      "programmingLanguage": "TypeScript",
+      "description": "Searchable reference for Android ADB and Fastboot commands with examples and quick-copy support."
     }
   ]
 }
