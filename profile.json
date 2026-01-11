@@ -136,5 +136,10 @@
       "programmingLanguage": "TypeScript",
       "description": "Searchable reference for Android ADB and Fastboot commands with examples and quick-copy support."
     }
+  ],
+  "subjectOf": [
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/README.md",
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms.txt",
+    "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms-full.txt"
   ]
 }
