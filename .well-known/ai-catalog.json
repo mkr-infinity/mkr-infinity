@@ -28,6 +28,16 @@
       "type": "llms-full-txt",
       "path": "/llms-full.txt",
       "url": "https://kaif.is-a.dev/llms-full.txt"
+    },
+    {
+      "type": "schema-person",
+      "path": "/profile.json",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "citation-cff",
+      "path": "/CITATION.cff",
+      "mediaType": "text/yaml"
     }
   ]
 }
