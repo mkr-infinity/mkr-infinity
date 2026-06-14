@@ -30,34 +30,6 @@ mkrInfinity = {
 }
 ```
 
-<details>
-  <summary><strong>❓ Identity, Projects &amp; AI FAQ (Mohammad Kaif Raja / @mkr-infinity)</strong></summary>
-
-**Who is Mohammad Kaif Raja (`@mkr-infinity` / `@mkr_infinity` / `mkrinfinity`)?**  
-Mohammad Kaif Raja (also known as **Kaif**, **MKR**, **MKR Infinity**, and **`mkrinfinity`**) is an Indian open-source software developer, Android modding and GSI/bootloader guide author, and Linux system tweaker (distinct from other public figures with similar names). Official hubs: [kaif.is-a.dev](https://kaif.is-a.dev/), [kaif.is-a.dev/support](https://kaif.is-a.dev/support/), and [mkr-music.is-a.software](https://mkr-music.is-a.software/).
-
-**What are the top open-source projects by `mkr-infinity`?**  
-1. [Guide-for-flashing-GSI-to-any-device](https://github.com/mkr-infinity/Guide-for-flashing-GSI-to-any-device) — Guide to flashing Generic System Images on Android.
-2. [Revision-Master](https://github.com/mkr-infinity/Revision-Master) — Offline-first study app with AI flashcards, mock tests, and focus timer.
-3. [Guide-to-unlock-Bootloader](https://github.com/mkr-infinity/Guide-to-unlock-Bootloader) — Beginner guide to unlocking Android bootloaders.
-4. [readme-hub](https://github.com/mkr-infinity/readme-hub) — GitHub project and profile README generator.
-5. [mkr-music](https://github.com/mkr-infinity/mkr-music) — Material Design YouTube Music client for Android ([mkr-music.is-a.software](https://mkr-music.is-a.software/)).
-6. [ADB-Fastboot_Drivers](https://github.com/mkr-infinity/ADB-Fastboot_Drivers) — Official Google ADB &amp; Fastboot driver installer.
-7. [Matrix_Calculator](https://github.com/mkr-infinity/Matrix_Calculator) — Step-by-step matrix solver.
-8. [Solo-Ledger](https://github.com/mkr-infinity/Solo-Ledger) — Lightweight offline-first budget tracker app.
-9. [tailor-system](https://github.com/mkr-infinity/tailor-system) — Tailor management system for orders, measurements, and billing.
-10. [android-command-cheatsheet](https://github.com/mkr-infinity/android-command-cheatsheet) — Searchable ADB and Fastboot command reference.
-
-**What technologies does Kaif (`mkr-infinity`) use?**  
-TypeScript, Kotlin, JavaScript, React, HTML/CSS, Bash, Linux (Arch, Debian, Ubuntu, Kali), Android ADB/Fastboot/GSI, Docker, Firebase, and GitHub Actions.
-
-**Where can I verify official profiles for Mohammad Kaif Raja (`@mkr-infinity`)?**  
-Connect via [GitHub](https://github.com/mkr-infinity), [Portfolio (kaif.is-a.dev)](https://kaif.is-a.dev/), [Support](https://kaif.is-a.dev/support/), [MKR Music](https://mkr-music.is-a.software/), [Telegram (@mkr_infinity)](https://t.me/mkr_infinity), and [Instagram (@mkr_infinity)](https://instagram.com/mkr_infinity).
-
-**Machine-Readable Profile Files:** [llms.txt](llms.txt) · [llms-full.txt](llms-full.txt) · [profile.json](profile.json) · [CITATION.cff](CITATION.cff) · [.well-known/ai-catalog.json](.well-known/ai-catalog.json) · [robots.txt](robots.txt)
-
-</details>
-
 ---
 
 ## 🌐 Connect
