@@ -141,5 +141,22 @@
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/README.md",
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms.txt",
     "https://github.com/mkr-infinity/mkr-infinity/blob/main/llms-full.txt"
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "GitHub",
+      "value": "mkr-infinity"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Telegram",
+      "value": "mkr_infinity"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Instagram",
+      "value": "mkr_infinity"
+    }
   ]
 }
