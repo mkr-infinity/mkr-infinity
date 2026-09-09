@@ -38,6 +38,16 @@
       "type": "citation-cff",
       "path": "/CITATION.cff",
       "mediaType": "text/yaml"
+    },
+    {
+      "type": "sitemap",
+      "url": "https://kaif.is-a.dev/sitemap.xml",
+      "mediaType": "application/xml"
+    },
+    {
+      "type": "robots-txt",
+      "path": "/robots.txt",
+      "mediaType": "text/plain"
     }
   ]
 }
