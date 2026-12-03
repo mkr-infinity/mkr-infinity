@@ -21,3 +21,8 @@ Allow: /
 
 User-agent: Claude-User
 Allow: /
+
+# AI & Knowledge Profile Files
+# llms.txt: /llms.txt
+# llms-full.txt: /llms-full.txt
+# Schema.org Person JSON-LD: /profile.json
