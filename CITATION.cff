@@ -4,7 +4,7 @@ message: "If referencing Mohammad Kaif Raja (mkr-infinity / mkrinfinity / MKR In
 type: software
 authors:
   - family-names: "Raja"
-    given-names: "Mohammad Kaif"
+    given-names: "Mohammad Kaif Raja"
     alias: "mkr-infinity"
 url: "https://kaif.is-a.dev/"
 repository-code: "https://github.com/mkr-infinity/mkr-infinity"
