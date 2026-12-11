@@ -1,17 +1,16 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ddccfe,100:0464cd&height=210&section=header&text=Mohammad%20Kaif%20Raja&fontSize=44&fontColor=86ddf3&fontAlignY=36&animation=fadeIn&desc=@mkr-infinity%20/%20@mkr_infinity&descAlignY=52&descAlign=50&descSize=18&descColor=c22e1d"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ddccfe,100:0464cd&height=210&section=header&text=Mohammad%20Kaif%20Raja&fontSize=44&fontColor=86ddf3&fontAlignY=36&animation=fadeIn&desc=@mkr-infinity%20/%20@mkr_infinity&descAlignY=52&descAlign=50&descSize=18&descColor=c22e1d" alt="Mohammad Kaif Raja (@mkr-infinity / @mkr_infinity) header banner"/>
 </p>
-
-
-
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2500&pause=1000&color=FFD800&center=true&vCenter=true&width=550&lines=Tech+Enthusiast;System+Builder;Android/Linux+Tweaker;Open+Source+Contributor;Performance+Tools+Builder;FOSS+Projects+Crafter;No-Code+Tool+Crafter" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2500&pause=1000&color=FFD800&center=true&vCenter=true&width=550&lines=Tech+Enthusiast;System+Builder;Android/Linux+Tweaker;Open+Source+Contributor;Performance+Tools+Builder;FOSS+Projects+Crafter;No-Code+Tool+Crafter" alt="Mohammad Kaif Raja roles: Tech Enthusiast, System Builder, Android and Linux Tweaker, Open Source Contributor"/>
 </p>
+
+
 
 
 ## 🧠 About Me
-```
+```python
 mkrInfinity = {
     "identity": {
         "name": "Mohammad Kaif Raja",
@@ -36,14 +35,14 @@ mkrInfinity = {
 ## 🌐 Connect
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=29&duration=2500&pause=2000&color=38BDF8&center=true&vCenter=true&width=500&lines=Let's+Connect+%26+Collaborate" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=29&duration=2500&pause=2000&color=38BDF8&center=true&vCenter=true&width=500&lines=Let's+Connect+%26+Collaborate" alt="Connect and collaborate with Mohammad Kaif Raja (@mkr-infinity)"/>
 </p>
 
 <!-- 🔥 MAIN CTA -->
 
 <p align="center">
   <a href="https://t.me/mkr_infinity">
-    <img src="https://img.shields.io/badge/💬%20Connect%20with%20me%20on%20Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/💬%20Connect%20with%20me%20on%20Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Connect with Mohammad Kaif Raja (@mkr_infinity) on Telegram"/>
   </a>
 </p>
 
@@ -51,15 +50,15 @@ mkrInfinity = {
 
 <p align="center">
   <a href="https://mkr-infinity.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Mohammad Kaif Raja (mkr-infinity) Portfolio"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://supportmkr.netlify.app/">
-    <img src="https://img.shields.io/badge/Support%20Page-FFD700?style=for-the-badge&logo=buymeacoffee&logoColor=000000"/>
+    <img src="https://img.shields.io/badge/Support%20Page-FFD700?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Support Mohammad Kaif Raja (mkr-infinity)"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://buymeacoffee.com/mkr_infinity">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000"/>
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee for @mkr_infinity"/>
   </a>
 </p>
 
@@ -67,7 +66,7 @@ mkrInfinity = {
 
 <p align="center">
   <a href="https://instagram.com/mkr_infinity">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow @mkr_infinity on Instagram"/>
   </a>
 </p>
 
@@ -79,15 +78,15 @@ mkrInfinity = {
 ## ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,kali,bash,docker,md,js,react,firebase,html,css,git,github" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,kali,bash,docker,md,js,react,firebase,html,css,git,github" alt="Tech stack of Mohammad Kaif Raja: Linux, Arch, Debian, Ubuntu, Kali, Bash, Docker, Markdown, JavaScript, React, Firebase, HTML, CSS, Git, GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android%20Modding-000000?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OS%20Flashing-000000?style=for-the-badge"/>
-   <img src="https://img.shields.io/badge/Vibe%20Coding-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/System%20Optimization-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Linux%20Tweaking-000000?style=for-the-badge&logo=linux"/>
+  <img src="https://img.shields.io/badge/Android%20Modding-000000?style=for-the-badge&logo=android&logoColor=white" alt="Android Modding"/>
+  <img src="https://img.shields.io/badge/OS%20Flashing-000000?style=for-the-badge" alt="OS Flashing and GSI"/>
+  <img src="https://img.shields.io/badge/Vibe%20Coding-000000?style=for-the-badge" alt="Vibe Coding and Rapid Prototyping"/>
+  <img src="https://img.shields.io/badge/System%20Optimization-000000?style=for-the-badge" alt="System Optimization"/>
+  <img src="https://img.shields.io/badge/Linux%20Tweaking-000000?style=for-the-badge&logo=linux" alt="Linux Tweaking"/>
 </p>
 
 
@@ -103,14 +102,14 @@ mkrInfinity = {
 </div>
 
 <details>
- <summary><strong>👇 CLICK HERE TO EXPLORE MY PROJECTS</strong>　│　⭐ Featured Apps　│　🧰 Tools & Guides</summary>
+  <summary><strong>👇 CLICK HERE TO EXPLORE MY PROJECTS</strong> | ⭐ Featured Apps | 🧰 Tools &amp; Guides</summary>
 <br/>
 
 <div align="center">
 
 
 
-## FEATURED BUILDS
+<h2>FEATURED BUILDS</h2>
 
 <sub>Three projects. Three different ideas. One open-source journey.</sub>
 
@@ -169,7 +168,7 @@ A practical reference for ADB, Fastboot, and Android device-development workflow
 <div align="center">
 
 <a href="https://github.com/mkr-infinity/android-command-cheatsheet"><img src="https://img.shields.io/badge/⌘%20EXPLORE%20PROJECT-F97316?style=for-the-badge&logo=github&logoColor=18181B" alt="Explore Android Command Cheatsheet"/></a>
-<a href="https://mkr-infinity.github.io/android-command-cheatsheet/"><img src="https://img.shields.io/badge/↗%20TRY%20LIVE%20TOOL-18181B?style=for-the-badge&logoColor=F97316" alt="Try Android Command Cheatsheet"/></a>
+<a href="https://mkr-infinity.github.io/android-command-cheatsheet/"><img src="https://img.shields.io/badge/↗%20TRY%20LIVE%20TOOL-18181B?style=for-the-badge&logo=android&logoColor=F97316" alt="Try Android Command Cheatsheet"/></a>
 
 </div>
 
@@ -181,7 +180,7 @@ A practical reference for ADB, Fastboot, and Android device-development workflow
 
 <div align="center">
 
-## THE TOOLBOX
+<h2>THE TOOLBOX</h2>
 
 <sub>More things from the workbench — explore, experiment, and build.</sub>
 
@@ -247,11 +246,11 @@ Every repository is another experiment, lesson, or idea in progress.
 
 <p align="center">
   <a href="https://supportmkr.netlify.app/">
-    <img src="https://img.shields.io/badge/Explore%20More%20Ways%20to%20Support-0A0A0A?style=for-the-badge&logo=buymeacoffee&logoColor=38BDF8"/>
+    <img src="https://img.shields.io/badge/Explore%20More%20Ways%20to%20Support-0A0A0A?style=for-the-badge&logo=buymeacoffee&logoColor=38BDF8" alt="Explore ways to support Mohammad Kaif Raja"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://buymeacoffee.com/mkr_infinity">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000"/>
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee for @mkr_infinity"/>
   </a>
 </p>
 
@@ -259,9 +258,9 @@ Every repository is another experiment, lesson, or idea in progress.
 
 |      Name      |                                    Icon                                    |                   Wallet Address                   |
 | :------------: | :------------------------------------------------------------------------: | :------------------------------------------------: |
-|    TON (TON)   |  <img src="https://cryptologos.cc/logos/toncoin-ton-logo.png" width="28"/> | `UQDTX8QV6csepk9U1-dGzhoPfE4MUZTzAjjVE6YVIKVWuVj1` |
-| Ethereum (ETH) | <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" width="28"/> |    `0x56dC57B9D03C6b947e49a28edC7e18FBe383365a`    |
-|  Solana (SOL)  |  <img src="https://cryptologos.cc/logos/solana-sol-logo.png" width="28"/>  |   `9JEjaDCfe9esp6ECpyww7Gm3NUcieiy7hMU1pKMQVWxP`   |
+|    TON (TON)   |  <img src="https://cryptologos.cc/logos/toncoin-ton-logo.png" width="28" alt="Toncoin TON logo"/> | `UQDTX8QV6csepk9U1-dGzhoPfE4MUZTzAjjVE6YVIKVWuVj1` |
+| Ethereum (ETH) | <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" width="28" alt="Ethereum ETH logo"/> |    `0x56dC57B9D03C6b947e49a28edC7e18FBe383365a`    |
+|  Solana (SOL)  |  <img src="https://cryptologos.cc/logos/solana-sol-logo.png" width="28" alt="Solana SOL logo"/>  |   `9JEjaDCfe9esp6ECpyww7Gm3NUcieiy7hMU1pKMQVWxP`   |
 
 
 <p align="center">
@@ -275,10 +274,9 @@ Every repository is another experiment, lesson, or idea in progress.
 ### Visitor's Count 👀
 
 <p align="center">
-  <img src="https://count.getloli.com/get/@mkr-infinity?theme=rule34" />
+  <img src="https://count.getloli.com/get/@mkr-infinity?theme=rule34" alt="Profile visitor counter for mkr-infinity" />
 </p>
 
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:1E3A8A&height=150&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:1E3A8A&height=150&section=footer" alt="Mohammad Kaif Raja (@mkr-infinity) footer wave banner"/>
 </p>

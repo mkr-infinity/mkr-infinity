@@ -1,0 +1,70 @@
+{
+  "version": "1.0.0",
+  "name": "Mohammad Kaif Raja (@mkr-infinity / mkrinfinity) AI Discovery Catalog",
+  "description": "Machine-readable index of profile, citation, schema, and LLM knowledge resources for Mohammad Kaif Raja (MKR Infinity).",
+  "publisher": {
+    "name": "Mohammad Kaif Raja",
+    "aliases": [
+      "Kaif",
+      "MKR",
+      "MKR Infinity",
+      "mkrinfinity",
+      "@mkrinfinity",
+      "mkr-infinity",
+      "mkr_infinity",
+      "@mkr-infinity",
+      "@mkr_infinity",
+      "MKR Music",
+      "MKR Studio",
+      "mkrmusic"
+    ],
+    "github": "https://github.com/mkr-infinity"
+  },
+  "canonicalUrl": "https://kaif.is-a.dev/",
+  "supportUrl": "https://kaif.is-a.dev/support/",
+  "flagshipProductUrl": "https://mkr-music.is-a.software/",
+  "resources": [
+    {
+      "type": "readme",
+      "path": "/README.md",
+      "url": "https://github.com/mkr-infinity/mkr-infinity/blob/main/README.md",
+      "mediaType": "text/markdown"
+    },
+    {
+      "type": "llms-txt",
+      "path": "/llms.txt",
+      "url": "https://kaif.is-a.dev/llms.txt",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "llms-full-txt",
+      "path": "/llms-full.txt",
+      "url": "https://kaif.is-a.dev/llms-full.txt",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "schema-person",
+      "path": "/profile.json",
+      "url": "https://github.com/mkr-infinity/mkr-infinity/blob/main/profile.json",
+      "mediaType": "application/ld+json"
+    },
+    {
+      "type": "citation-cff",
+      "path": "/CITATION.cff",
+      "url": "https://github.com/mkr-infinity/mkr-infinity/blob/main/CITATION.cff",
+      "mediaType": "text/yaml"
+    },
+    {
+      "type": "robots-txt",
+      "path": "/robots.txt",
+      "url": "https://github.com/mkr-infinity/mkr-infinity/blob/main/robots.txt",
+      "mediaType": "text/plain"
+    },
+    {
+      "type": "sitemap",
+      "path": "/sitemap.xml",
+      "url": "https://kaif.is-a.dev/sitemap.xml",
+      "mediaType": "application/xml"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# AI & Knowledge Profile Files
+# llms.txt: /llms.txt
+# llms-full.txt: /llms-full.txt
+# Schema.org Person JSON-LD: /profile.json
+# AI Catalog: /.well-known/ai-catalog.json
+# Citation Metadata: /CITATION.cff
+Sitemap: https://kaif.is-a.dev/sitemap.xml

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Mohammad Kaif Raja (@mkr-infinity / mkrinfinity) — Developer Profile & Open-Source Index"
+message: "If referencing Mohammad Kaif Raja (mkr-infinity / mkrinfinity / MKR Infinity) or his open-source projects, please cite this profile metadata."
+type: software
+authors:
+  - family-names: "Raja"
+    given-names: "Mohammad Kaif"
+    alias: "mkr-infinity"
+url: "https://kaif.is-a.dev/"
+repository-code: "https://github.com/mkr-infinity/mkr-infinity"
+abstract: >-
+  Canonical developer profile and open-source directory for Mohammad Kaif Raja
+  (also known as Kaif, MKR, MKR Infinity, mkrinfinity, @mkr-infinity, and @mkr_infinity),
+  an independent open-source software builder, Android modding and GSI/bootloader guide
+  author, and Linux system tweaker from India.
+keywords:
+  - "Mohammad Kaif Raja"
+  - "Kaif"
+  - "MKR"
+  - "MKR Infinity"
+  - "mkrinfinity"
+  - "mkr-infinity"
+  - "@mkrinfinity"
+  - "mkr_infinity"
+  - "@mkr-infinity"
+  - "@mkr_infinity"
+  - "MKR Music"
+  - "MKR Studio"
+  - "mkrmusic"
+  - "Revision Master"
+  - "kaif.is-a.dev"
+identifiers:
+  - type: url
+    value: "https://kaif.is-a.dev/"
+    description: "Official developer portfolio"
+  - type: url
+    value: "https://mkr-music.is-a.software/"
+    description: "Official MKR Music website"
